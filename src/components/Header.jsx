@@ -156,8 +156,8 @@ export default function Header() {
     <HeaderWrapper>
       <Nav>
         <Logo to="/">
-          <LogoIcon>H</LogoIcon>
-          <span>한패스</span>
+          <LogoIcon>D</LogoIcon>
+          <span>데모페이</span>
         </Logo>
 
         <NavLinks $open={menuOpen}>

@@ -285,7 +285,7 @@ export default function HomePage() {
                 <GradientText>스마트 금융</GradientText> 플랫폼
               </HeroTitle>
               <HeroDesc>
-                한패스와 함께 간편한 송금, 스마트한 투자, 안전한 자산 관리를
+                데모페이와 함께 간편한 송금, 스마트한 투자, 안전한 자산 관리를
                 하나의 플랫폼에서 경험하세요.
               </HeroDesc>
               <HeroActions>
@@ -331,7 +331,7 @@ export default function HomePage() {
 
       <FeaturesSection>
         <Container>
-          <SectionTitle>왜 <GradientText>한패스</GradientText>인가요?</SectionTitle>
+          <SectionTitle>왜 <GradientText>데모페이</GradientText>인가요?</SectionTitle>
           <SectionSubtitle>
             혁신적인 기술과 사용자 중심 설계로 최고의 금융 경험을 제공합니다.
           </SectionSubtitle>
@@ -353,7 +353,7 @@ export default function HomePage() {
         <Container>
           <CTATitle>지금 바로 시작하세요</CTATitle>
           <CTADesc>
-            3분 안에 계정을 만들고 한패스의 모든 금융 서비스를 무료로 이용해보세요.
+            3분 안에 계정을 만들고 데모페이의 모든 금융 서비스를 무료로 이용해보세요.
           </CTADesc>
           <Link to="/login">
             <Button $variant="primary" $size="lg">

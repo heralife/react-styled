@@ -292,7 +292,7 @@ export default function ServicesPage() {
       <ServicesHero>
         <Container>
           <HeroTitle>
-            <GradientText>한패스</GradientText>의 서비스
+            <GradientText>데모페이</GradientText>의 서비스
           </HeroTitle>
           <HeroDesc>
             금융의 모든 것을 하나의 플랫폼에서. 간편하고 안전한 서비스를 만나보세요.
@@ -304,7 +304,7 @@ export default function ServicesPage() {
         <Container>
           <SectionTitle>주요 서비스</SectionTitle>
           <SectionSubtitle>
-            한패스가 제공하는 다양한 금융 서비스를 확인하세요.
+            데모페이가 제공하는 다양한 금융 서비스를 확인하세요.
           </SectionSubtitle>
           <ServicesGrid>
             {services.map((s, i) => (
@@ -330,7 +330,7 @@ export default function ServicesPage() {
         <Container>
           <SectionTitle>합리적인 요금제</SectionTitle>
           <SectionSubtitle>
-            나에게 맞는 플랜을 선택하고 한패스의 모든 서비스를 이용하세요.
+            나에게 맞는 플랜을 선택하고 데모페이의 모든 서비스를 이용하세요.
           </SectionSubtitle>
           <PricingGrid>
             {plans.map((p, i) => (

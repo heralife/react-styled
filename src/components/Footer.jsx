@@ -143,9 +143,9 @@ export default function Footer() {
       <FooterInner>
         <FooterGrid>
           <FooterBrand>
-            <h3>한패스</h3>
+            <h3>데모페이</h3>
             <p>
-              한패스는 혁신적인 핀테크 기술로 개인과 기업의 금융 생활을
+              데모페이는 혁신적인 핀테크 기술로 개인과 기업의 금융 생활을
               더 간편하고 안전하게 만들어갑니다.
             </p>
             <SocialLinks>
@@ -179,11 +179,11 @@ export default function Footer() {
             <h4>고객 지원</h4>
             <ContactItem>
               <HiPhone />
-              <span>1588-0000</span>
+              <span>000-0000-0000</span>
             </ContactItem>
             <ContactItem>
               <HiMail />
-              <span>support@hanpass.co.kr</span>
+              <span>support@example.com</span>
             </ContactItem>
             <p style={{ fontSize: '0.8125rem', marginTop: '8px' }}>
               평일 09:00 - 18:00
@@ -192,7 +192,7 @@ export default function Footer() {
         </FooterGrid>
 
         <FooterBottom>
-          <span>&copy; 2026 한패스(HanPass). All rights reserved.</span>
+          <span>개인 작업 데모 · 실제 회사와 무관합니다</span>
           <BottomLinks>
             <a href="#">이용약관</a>
             <a href="#">개인정보처리방침</a>

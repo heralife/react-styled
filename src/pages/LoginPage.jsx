@@ -251,8 +251,8 @@ export default function LoginPage() {
     <LoginWrapper>
       <LoginCard>
         <LoginHeader>
-          <LoginLogo>H</LoginLogo>
-          <LoginTitle><GradientText>한패스</GradientText> 로그인</LoginTitle>
+          <LoginLogo>D</LoginLogo>
+          <LoginTitle><GradientText>데모페이</GradientText> 로그인</LoginTitle>
           <LoginSubtitle>계정에 로그인하여 서비스를 이용하세요</LoginSubtitle>
         </LoginHeader>
 
