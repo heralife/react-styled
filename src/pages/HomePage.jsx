@@ -82,6 +82,11 @@ const HeroActions = styled.div`
   @media (max-width: 768px) {
     justify-content: center;
   }
+  /* 휴대폰: 버튼 글자가 중간에서 끊기지 않게 */
+  @media (max-width: 480px) {
+    a, button { white-space: nowrap; }
+    button { padding-left: 16px; padding-right: 16px; font-size: 0.9rem; }
+  }
 `
 
 const HeroVisual = styled.div`
